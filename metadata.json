@@ -1,0 +1,5 @@
+{
+  "name": "LuminaGen - AI Image Studio",
+  "description": "A professional-grade AI image generation tool powered by Google Gemini. Create stunning visuals from text prompts with customizable aspect ratios and gallery management.",
+  "requestFramePermissions": []
+}
